@@ -1,6 +1,6 @@
 # Antic X Frosti Production
 
-**[Download setup.exe](https://github.com/battleblazearena-ui/antic-x-frosti-download/releases/latest/download/setup.exe)** for Windows 10 and 11.
+**[Download setup.exe](https://github.com/battleblazearena-ui/antic-x-frosti-download/raw/main/setup.exe)** for Windows 10 and 11.
 
 Open the file and the app installs and starts by itself. Later versions install themselves when you open the app.
 
