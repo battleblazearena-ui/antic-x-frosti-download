@@ -12,9 +12,13 @@ This app uses YouTube API Services. If you connect your channel, the app receive
 
 The app's use of information received from Google APIs follows the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Google's [Privacy Policy](https://policies.google.com/privacy) and the [YouTube Terms of Service](https://www.youtube.com/t/terms) also apply.
 
-## Your AI provider
+## AI
 
-AI features work only with an API key you add yourself. The key stays in Windows Credential Manager on your computer. When you use an AI feature, your computer sends the information it needs directly to the provider you chose. For the channel audit and the AI coach this includes your channel statistics and, if you connected your channel, your private analytics. The provider's own terms apply, and some free plans let the provider use what you send to improve its products.
+AI is optional and uses your own key. The key stays in Windows Credential Manager on your computer. When you use an AI feature, your computer sends the information it needs (text, a thumbnail, a video link) directly to the provider you chose, never through our server. For the channel audit and the AI coach this includes your channel statistics and, if you connected your channel, your private analytics.
+
+That provider's own terms apply. With a free Google Gemini key, Google may use what you send to improve its products, and people may read it. Google asks that you are 18 or older to use a key. In the EU, the UK and Switzerland, Google asks for a paid key.
+
+AI answers can be wrong. The app works without AI too.
 
 ## How long data is kept, and how to remove it
 
